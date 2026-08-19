@@ -49,7 +49,7 @@ Aqua Glide focuses on cinematic presentation, smooth interactions, responsive la
 ## 🚀 Getting Started
 
 ### Clone the repository
-
+### OR  Download
 
 ### Install dependencies
 
