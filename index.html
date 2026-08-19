@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>AQUA GLIDE | Премиум Детейлинг</title>
+  <meta name="description" content="AQUA GLIDE — закрытая лаборатория автоэстетики. PPF, керамика, детейлинг интерьера. Никаких компромиссов." />
+  
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Inter:wght@300;400;500;600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="loading">
+
+  <!-- PARTICLES BACKGROUND -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- SPARKLE ICON -->
+  <div class="sparkle-float" aria-hidden="true">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l1.5 5.5L19 12l-5.5 3.5L12 21l-1.5-5.5L5 12l5.5-3.5L12 3z"/>
+    </svg>
+  </div>
+
+  <!-- HEADER -->
+  <header class="hud-header">
+    <a href="/" class="logo">AQUA GLIDE</a>
+    
+    <nav class="nav-desktop">
+      <a href="/" class="active">Главная</a>
+      <a href="/services.html">Услуги</a>
+      <a href="/about.html">О нас</a>
+      <a href="/contact.html">Контакты</a>
+    </nav>
+    
+    <div class="menu-btn" data-modal-target>СВЯЗАТЬСЯ</div>
+    
+    <button class="hamburger" id="hamburger-btn" aria-label="Открыть меню">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <line x1="3" y1="12" x2="21" y2="12"/>
+        <line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </header>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+    <a href="/">Главная</a>
+    <a href="/services.html">Услуги</a>
+    <a href="/about.html">О нас</a>
+    <a href="/contact.html">Контакты</a>
+  </div>
+
+  <!-- BACKGROUND TEXT LAYER -->
+  <div class="bg-typography" aria-hidden="true">
+     <div class="massive-word" id="bg-word-1">AQUA</div>
+     <div class="massive-word" id="bg-word-2">GLIDE</div>
+  </div>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- ============================================== -->
+      <!-- 1. THE HERO SCALE SEQUENCE                     -->
+      <!-- ============================================== -->
+      <section class="hero-sequence">
+        <div class="hero-pin-wrapper">
+          <div class="hero-video-container">
+            <video autoplay muted loop playsinline src="/Ваше_видео_је_спремно.mp4"></video>
+            <div class="hero-overlay"></div>
+            
+            <div class="hero-ui">
+               <p class="hero-subtitle gs-fade">ПРЕМИУМ ДЕТЕЙЛИНГ СТУДИЯ</p>
+               <h1 class="hero-title gs-fade">Искусство полного восстановления.</h1>
+               
+               <!-- NEW INTERACTIVE BUTTONS -->
+               <div class="hero-interactive-section gs-fade">
+                 <div class="hero-services-title">PREMIUM SERVICES</div>
+                 <div class="hero-interactive-buttons">
+                   
+                   <button class="glass-btn" data-modal-target>
+                     <span class="hero-btn-text">CERAMIC<br>COATING</span>
+                     <div class="hero-btn-icon">
+                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                         <path d="M12 2L3 7v5c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+                         <path d="M9 12l2 2 4-4"/>
+                       </svg>
+                     </div>
+                   </button>
+
+                   <button class="glass-btn" data-modal-target>
+                     <span class="hero-btn-text">EXPRESS<br>SHINE</span>
+                     <div class="hero-btn-icon">
+                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                         <path d="M12 3l1.5 5.5L19 12l-5.5 3.5L12 21l-1.5-5.5L5 12l5.5-3.5L12 3z"/>
+                       </svg>
+                     </div>
+                   </button>
+
+                   <button class="glass-btn" data-modal-target>
+                     <span class="hero-btn-text">INTERIOR<br>DETAIL</span>
+                     <div class="hero-btn-icon">
+                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                         <circle cx="12" cy="12" r="10"/>
+                         <circle cx="12" cy="12" r="3"/>
+                         <line x1="12" y1="2" x2="12" y2="9"/>
+                         <line x1="12" y1="15" x2="12" y2="22"/>
+                         <line x1="2" y1="12" x2="9" y2="12"/>
+                         <line x1="15" y1="12" x2="22" y2="12"/>
+                       </svg>
+                     </div>
+                   </button>
+
+                 </div>
+               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 2. THE PHILOSOPHY                              -->
+      <!-- ============================================== -->
+      <section class="philosophy-sequence">
+         <div class="phil-content">
+            <div class="section-label gs-fade">ФИЛОСОФИЯ</div>
+            <h2 class="phil-title gs-fade">Мы не приемлем поток.</h2>
+            <div class="neon-line neon-line-left gs-fade"></div>
+            <p class="phil-text gs-fade">AQUA GLIDE — это закрытая лаборатория автоэстетики. Изолированные боксы. Идеальный микроклимат. Студийный свет. Никаких компромиссов в вопросах качества.</p>
+         </div>
+         <div class="phil-media gs-fade-3d">
+             <video autoplay muted loop playsinline src="/Создание_видео_для_отделов.mp4"></video>
+         </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 3. PREMIUM SERVICES CARDS                      -->
+      <!-- ============================================== -->
+      <section class="services-section">
+        <div class="section-label gs-fade">ЧТО МЫ ДЕЛАЕМ</div>
+        <h2 class="section-title gs-fade">Премиум услуги</h2>
+        
+        <div class="services-grid">
+          <!-- Ceramic Coating -->
+          <div class="service-card gs-fade-3d">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L3 7v5c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-9-5z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Керамическое покрытие</h3>
+            <p>Нанокерамический панцирь Gtechniq Crystal Serum Ultra. Зеркальный блеск на 5+ лет с гидрофобным эффектом самоочистки.</p>
+          </div>
+
+          <!-- Express Shine -->
+          <div class="service-card gs-fade-3d">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.5 5.5L19 12l-5.5 3.5L12 21l-1.5-5.5L5 12l5.5-3.5L12 3z"/>
+              </svg>
+            </div>
+            <h3>Полировка кузова</h3>
+            <p>Многоэтапная абразивная полировка с восстановлением заводского лакокрасочного покрытия до состояния зеркала.</p>
+          </div>
+
+          <!-- Interior Detail -->
+          <div class="service-card gs-fade-3d">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <circle cx="12" cy="12" r="3"/>
+                <line x1="12" y1="2" x2="12" y2="9"/>
+                <line x1="12" y1="15" x2="12" y2="22"/>
+                <line x1="2" y1="12" x2="9" y2="12"/>
+                <line x1="15" y1="12" x2="22" y2="12"/>
+              </svg>
+            </div>
+            <h3>Детейлинг интерьера</h3>
+            <p>Глубокая химчистка и паровая обработка кожи, пластика, потолка. Возвращаем салону матовый заводской вид.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 4. HORIZONTAL GALLERY (Projects)               -->
+      <!-- ============================================== -->
+      <section class="horizontal-scroll-section">
+        <div class="horizontal-wrapper">
+          
+          <!-- Item 1: PPF -->
+          <div class="h-item">
+             <img src="/img/porsche.png" alt="PPF Porsche 911">
+             <div class="h-text">
+                <h3>Полиуретан XPEL</h3>
+                <p>Невидимая броня, способная самовосстанавливаться. Абсолютная защита кузова от гравия и реагентов на трассе.</p>
+             </div>
+          </div>
+
+          <!-- Item 2: Ceramic -->
+          <div class="h-item">
+             <img src="/img/bmw.jpg" alt="BMW Ceramic Coating">
+             <div class="h-text">
+                <h3>Керамика 9H</h3>
+                <p>Нанокерамический панцирь Gtechniq. Зеркальный блеск, агрессивный гидрофоб и эффект самоочистки кузова.</p>
+             </div>
+          </div>
+
+          <!-- Item 3: Interior -->
+          <div class="h-item">
+             <img src="/img/interior.jpg" alt="Interior Detailing">
+             <div class="h-text">
+                <h3>Интерьер</h3>
+                <p>Глубокая очистка кожи и пластика с консервацией. Возвращаем салону матовый заводской вид.</p>
+             </div>
+          </div>
+
+          <!-- Item 4: PPF Application -->
+          <div class="h-item">
+             <img src="/img/ppf.jpg" alt="PPF Application">
+             <div class="h-text">
+                <h3>Оклейка плёнкой</h3>
+                <p>Прецизионная оклейка защитной плёнкой PPF с компьютерной выкройкой. Защита капота, бамперов и порогов.</p>
+             </div>
+          </div>
+
+          <!-- Item 5: Mercedes -->
+          <div class="h-item">
+             <img src="/img/mercedes.jpg" alt="Mercedes Polishing">
+             <div class="h-text">
+                <h3>Восстановительная полировка</h3>
+                <p>Полная коррекция лакокрасочного покрытия. Удаление царапин, голограмм, потертостей до идеального зеркала.</p>
+             </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 5. STATISTICS                                   -->
+      <!-- ============================================== -->
+      <section class="stats-section">
+        <div class="stats-grid">
+          <div class="stat-item gs-fade">
+            <div class="stat-number" data-target="5000">0</div>
+            <div class="stat-label">Авто обслужено</div>
+          </div>
+          <div class="stat-item gs-fade">
+            <div class="stat-number" data-target="8">0</div>
+            <div class="stat-label">Лет опыта</div>
+          </div>
+          <div class="stat-item gs-fade">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Мастеров в команде</div>
+          </div>
+          <div class="stat-item gs-fade">
+            <div class="stat-number" data-target="100">0</div>
+            <div class="stat-label">Гарантия качества %</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================== -->
+      <!-- 6. FOOTER                                       -->
+      <!-- ============================================== -->
+      <section class="footer-sequence">
+         <div class="footer-content gs-fade">
+            <h2>Доверьте нам самое ценное.</h2>
+            <button class="action-btn" data-modal-target>Забронировать визит</button>
+            
+            <div class="footer-grid">
+               <div>
+                  <span>АДРЕС</span>
+                  <p>Киев, Новопечерская 42</p>
+               </div>
+               <div>
+                  <span>ТЕЛЕФОН</span>
+                  <p>+380 (99) 123-45-67</p>
+               </div>
+               <div>
+                  <span>ГРАФИК</span>
+                  <p>Пн–Сб: 09:00 – 20:00</p>
+               </div>
+            </div>
+
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#" aria-label="Telegram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3V2z"/></svg>
+              </a>
+              <a href="#" aria-label="TikTok">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg>
+              </a>
+            </div>
+
+            <div class="footer-bottom">
+              © 2025 AQUA GLIDE. Все права защищены.
+            </div>
+         </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="booking-modal">
+    <div class="modal-window">
+      <button class="modal-close" id="modal-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h3 class="modal-heading">СВЯЗАТЬСЯ</h3>
+      <form class="modal-form" id="modal-form">
+        <input type="text" placeholder="Ваше Имя" required>
+        <input type="tel" placeholder="+380 (__) ___-__-__" required>
+        <input type="text" placeholder="Марка автомобиля">
+        <select>
+          <option value="" disabled selected>Выберите услугу</option>
+          <option>Керамическое покрытие</option>
+          <option>Полиуретановая плёнка PPF</option>
+          <option>Полировка кузова</option>
+          <option>Детейлинг интерьера</option>
+          <option>Химчистка салона</option>
+          <option>Тонировка стёкол</option>
+          <option>Другое</option>
+        </select>
+        <button type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Услуги | AQUA GLIDE</title>
+  <meta name="description" content="Премиум услуги детейлинга: керамика, антигравийная пленка, химчистка, полировка." />
+  
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Inter:wght@300;400;500;600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="loading">
+
+  <canvas id="particles-canvas"></canvas>
+
+  <header class="hud-header">
+    <a href="/" class="logo">AQUA GLIDE</a>
+    <nav class="nav-desktop">
+      <a href="/">Главная</a>
+      <a href="/services.html" class="active">Услуги</a>
+      <a href="/about.html">О нас</a>
+      <a href="/contact.html">Контакты</a>
+    </nav>
+    <div class="menu-btn" data-modal-target>СВЯЗАТЬСЯ</div>
+    <button class="hamburger" id="hamburger-btn" aria-label="Открыть меню">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="/">Главная</a>
+    <a href="/services.html">Услуги</a>
+    <a href="/about.html">О нас</a>
+    <a href="/contact.html">Контакты</a>
+  </div>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- HERO -->
+      <section class="page-hero">
+        <div class="page-hero-bg gs-scale">
+          <img src="/img/mercedes.jpg" alt="Услуги детейлинга">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content gs-fade">
+          <div class="section-label">ЧТО МЫ ДЕЛАЕМ</div>
+          <h1>Наши услуги</h1>
+          <p>Безупречный результат. Индивидуальный подход. Технологии завтрашнего дня.</p>
+        </div>
+      </section>
+
+      <!-- SERVICES GRID -->
+      <section style="padding: 6rem 0 10rem; position: relative; z-index: 20;">
+        <div class="services-full-grid">
+          
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/ppf.jpg" alt="PPF"></div>
+            <div class="card-body">
+              <h3>Полиуретановая плёнка PPF</h3>
+              <p>Прецизионная оклейка защитной плёнкой XPEL Ultimate Plus. Защита капота, бамперов и порогов от гравия и реагентов.</p>
+              <div class="card-price">От $1200</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/bmw.jpg" alt="Ceramic"></div>
+            <div class="card-body">
+              <h3>Керамическое покрытие 9H</h3>
+              <p>Нанокерамический панцирь Gtechniq. Зеркальный блеск, агрессивный гидрофоб и эффект самоочистки кузова.</p>
+              <div class="card-price">От $500</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/interior.jpg" alt="Interior"></div>
+            <div class="card-body">
+              <h3>Детейлинг интерьера</h3>
+              <p>Глубокая химчистка, паровая обработка кожи и пластика с последующей консервацией. Возвращаем матовый заводской вид.</p>
+              <div class="card-price">От $300</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/polishing.jpg" alt="Polishing"></div>
+            <div class="card-body">
+              <h3>Восстановительная полировка</h3>
+              <p>Полная коррекция ЛКП. Удаление царапин, голограмм, потертостей до идеального зеркального блеска.</p>
+              <div class="card-price">От $450</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/tesla.jpg" alt="Wash"></div>
+            <div class="card-body">
+              <h3>Премиум мойка</h3>
+              <p>Трехфазная деликатная мойка кузова с турбосушкой. Очистка дисков, чернение резины, обезжиривание кузова.</p>
+              <div class="card-price">От $50</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+          <div class="service-full-card gs-fade-3d">
+            <div class="card-image"><img src="/img/audi.png" alt="Detailing"></div>
+            <div class="card-body">
+              <h3>Антихром и стайлинг</h3>
+              <p>Оклейка хромированных элементов в черный глянец. Тонировка оптики, брендирование и создание агрессивного стиля.</p>
+              <div class="card-price">От $200</div>
+              <a href="#" class="card-link" data-modal-target>Забронировать <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FOOTER (same as index) -->
+      <section class="footer-sequence" style="min-height: auto; padding-top: 4rem;">
+         <div class="footer-content gs-fade">
+            <div class="footer-bottom" style="margin-top:0;">
+              © 2025 AQUA GLIDE. Все права защищены.
+            </div>
+         </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="booking-modal">
+    <div class="modal-window">
+      <button class="modal-close" id="modal-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h3 class="modal-heading">СВЯЗАТЬСЯ</h3>
+      <form class="modal-form" id="modal-form">
+        <input type="text" placeholder="Ваше Имя" required>
+        <input type="tel" placeholder="+380 (__) ___-__-__" required>
+        <select>
+          <option value="" disabled selected>Выберите услугу</option>
+          <option>Керамическое покрытие</option>
+          <option>Полиуретановая плёнка PPF</option>
+          <option>Полировка кузова</option>
+          <option>Детейлинг интерьера</option>
+        </select>
+        <button type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

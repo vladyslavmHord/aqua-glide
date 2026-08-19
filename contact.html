@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Контакты | AQUA GLIDE</title>
+  <meta name="description" content="Свяжитесь с нами для бронирования услуг премиум детейлинга." />
+  
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;700&family=Inter:wght@300;400;500;600&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body class="loading">
+
+  <canvas id="particles-canvas"></canvas>
+
+  <header class="hud-header">
+    <a href="/" class="logo">AQUA GLIDE</a>
+    <nav class="nav-desktop">
+      <a href="/">Главная</a>
+      <a href="/services.html">Услуги</a>
+      <a href="/about.html">О нас</a>
+      <a href="/contact.html" class="active">Контакты</a>
+    </nav>
+    <div class="menu-btn" data-modal-target>СВЯЗАТЬСЯ</div>
+    <button class="hamburger" id="hamburger-btn" aria-label="Открыть меню">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </header>
+
+  <div class="mobile-nav" id="mobile-nav">
+    <button class="mobile-nav-close" id="mobile-nav-close">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <a href="/">Главная</a>
+    <a href="/services.html">Услуги</a>
+    <a href="/about.html">О нас</a>
+    <a href="/contact.html">Контакты</a>
+  </div>
+
+  <main id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- HERO -->
+      <section class="page-hero" style="height: 40vh; min-height: 250px;">
+        <div class="page-hero-bg gs-scale">
+          <img src="/img/interior.jpg" alt="Контакты">
+        </div>
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content gs-fade">
+          <h1>Свяжитесь с нами</h1>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section class="contact-section">
+        
+        <div class="contact-info gs-fade-3d">
+          <h2>Ждем вас в гости</h2>
+          <p style="color: var(--grey); margin-bottom: 2rem;">Оставьте заявку, и наш менеджер свяжется с вами в течение 15 минут для консультации.</p>
+          
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Адрес</h4>
+              <p>г. Киев, ул. Новопечерская, 42</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Телефон</h4>
+              <p>+380 (99) 123-45-67</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-card-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>График работы</h4>
+              <p>Пн–Сб: 09:00 – 20:00<br>Вс: Выходной</p>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <a href="#" aria-label="Instagram">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="Telegram">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M22 2L11 13"/><path d="M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Form -->
+        <div class="contact-form gs-fade-3d">
+          <h3>Написать нам</h3>
+          <form id="contact-page-form">
+            <input type="text" placeholder="Ваше Имя" required>
+            <input type="tel" placeholder="+380 (__) ___-__-__" required>
+            <input type="text" placeholder="Марка автомобиля">
+            <select>
+              <option value="" disabled selected>Интересующая услуга</option>
+              <option>Керамика</option>
+              <option>Антигравийная пленка (PPF)</option>
+              <option>Полировка</option>
+              <option>Химчистка</option>
+              <option>Другое</option>
+            </select>
+            <textarea rows="4" placeholder="Дополнительные пожелания..."></textarea>
+            <button type="submit">ОТПРАВИТЬ СООБЩЕНИЕ</button>
+          </form>
+        </div>
+
+      </section>
+
+      <!-- FOOTER -->
+      <section class="footer-sequence" style="min-height: auto; padding-top: 4rem;">
+         <div class="footer-content gs-fade">
+            <div class="footer-bottom" style="margin-top:0;">
+              © 2025 AQUA GLIDE. Все права защищены.
+            </div>
+         </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal-backdrop" id="booking-modal">
+    <div class="modal-window">
+      <button class="modal-close" id="modal-close">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h3 class="modal-heading">СВЯЗАТЬСЯ</h3>
+      <form class="modal-form" id="modal-form">
+        <input type="text" placeholder="Ваше Имя" required>
+        <input type="tel" placeholder="+380 (__) ___-__-__" required>
+        <button type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
